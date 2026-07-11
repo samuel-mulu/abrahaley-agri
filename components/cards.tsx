@@ -180,7 +180,7 @@ export function FAQCard({
         </span>
       </button>
       {isOpen && (
-        <p className="mt-3 text-sm" style={{ color: COLORS.muted }}>
+        <p className="mt-3 text-base" style={{ color: COLORS.foreground }}>
           {answer}
         </p>
       )}

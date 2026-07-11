@@ -107,7 +107,7 @@ export default function ProductsSection() {
               >
                 <p className="font-semibold">{product.name}</p>
                 {product.varieties && (
-                  <p className="text-xs mt-2" style={{ color: COLORS.muted }}>
+                  <p className="text-sm mt-2" style={{ color: COLORS.foreground }}>
                     {product.varieties.join(', ')}
                   </p>
                 )}

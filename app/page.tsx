@@ -42,8 +42,8 @@ export default function Page() {
             contactPoint: {
               '@type': 'ContactPoint',
               contactType: 'Customer Support',
-              email: 'info@abrahaley.com',
-              telephone: '+251-1-234-5678',
+              email: 'abrhaleyydeg@gmail.com',
+              telephone: '+251911233225',
             },
             areaServed: ['ET', 'AE', 'GB', 'US', 'EU'],
             knowsAbout: ['Coffee', 'Lentils', 'Spices', 'Grains'],

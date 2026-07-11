@@ -1,6 +1,8 @@
 'use client'
 
 import Image from 'next/image'
+import Link from 'next/link'
+import { LinkButton } from '../ui/button'
 import { COLORS } from '@/lib/constants'
 import { useState, useEffect } from 'react'
 
@@ -39,18 +41,12 @@ export default function HeroSection() {
           Sustainably sourced crops connecting Ethiopian farmers to global markets
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <button
-            className="px-8 py-3 rounded-lg font-semibold text-white transition-all hover:shadow-lg hover:scale-105"
-            style={{ backgroundColor: COLORS.primary }}
-          >
+          <LinkButton href="#products" className="px-8 py-3" style={{ backgroundColor: COLORS.primary, color: '#fff' }} aria-label="Explore Products">
             Explore Products
-          </button>
-          <button
-            className="px-8 py-3 rounded-lg font-semibold border-2 transition-all hover:shadow-lg"
-            style={{ borderColor: COLORS.card, color: COLORS.card }}
-          >
+          </LinkButton>
+          <LinkButton href="/contact" className="px-8 py-3" style={{ borderColor: COLORS.card, color: COLORS.card }} aria-label="Contact Us">
             Contact Us
-          </button>
+          </LinkButton>
         </div>
       </div>
 

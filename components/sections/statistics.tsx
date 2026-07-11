@@ -5,10 +5,12 @@ import { StatCard } from '../cards'
 import { COLORS } from '@/lib/constants'
 
 const STATS = [
-  { number: 15, label: 'Years of Experience', unit: '+' },
+  { number: 9, label: 'Years of Experience', unit: '+' },
   { number: 50, label: 'Export Partners', unit: '+' },
   { number: 10000, label: 'Tons Exported Annually', unit: '+' },
   { number: 95, label: 'Customer Satisfaction', unit: '%' },
+  { number: 2500, label: 'Farmers Supported', unit: '+' },
+  { number: 60, label: 'Countries Served', unit: '' },
 ]
 
 function CounterAnimation({ end }: { end: number }) {
@@ -62,14 +64,14 @@ export default function StatisticsSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {STATS.map((stat, index) => (
-            <div key={index} className="text-center">
-              <div className="text-4xl font-bold mb-2" style={{ color: COLORS.secondary }}>
+            <div key={index} className="text-center p-6 rounded-lg" style={{ backgroundColor: COLORS.card, boxShadow: '0 6px 18px rgba(0,0,0,0.06)' }}>
+              <div className="text-5xl font-extrabold mb-2" style={{ color: COLORS.primary }}>
                 <CounterAnimation end={stat.number} />
-                <span className="text-2xl">{stat.unit}</span>
+                <span className="text-2xl ml-1 align-super">{stat.unit}</span>
               </div>
-              <p className="text-sm font-medium" style={{ color: COLORS.foreground }}>
+              <p className="text-sm font-semibold uppercase tracking-wide" style={{ color: COLORS.mutedForeground }}>
                 {stat.label}
               </p>
             </div>

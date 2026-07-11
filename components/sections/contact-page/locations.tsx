@@ -6,8 +6,8 @@ const LOCATIONS = [
   {
     title: 'Addis Ababa Headquarters',
     address: 'Addis Ababa, Ethiopia',
-    phone: '+251 11 111 1111',
-    email: 'info@abrahaley.com',
+    phone: '+251911233225',
+    email: 'abrhaleyydeg@gmail.com',
     hours: 'Mon - Fri: 9:00 AM - 6:00 PM ET',
   },
   {

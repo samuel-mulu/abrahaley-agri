@@ -5,6 +5,7 @@ import './globals.css'
 import ScrollProgress from '@/components/scroll-progress'
 import BackToTop from '@/components/back-to-top'
 import CookieBanner from '@/components/cookie-banner'
+import SplashScreen from '@/components/splash-screen'
 
 const poppins = Poppins({
   subsets: ['latin'],
@@ -56,6 +57,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${poppins.variable} ${inter.variable}`}>
       <body className="bg-background font-sans antialiased">
+        <SplashScreen />
         <ScrollProgress />
         <BackToTop />
         <CookieBanner />

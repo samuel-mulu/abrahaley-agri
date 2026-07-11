@@ -1,3 +1,5 @@
+import Link from 'next/link'
+import { LinkButton } from '../ui/button'
 import { COLORS } from '@/lib/constants'
 
 export default function CTASection() {
@@ -11,18 +13,12 @@ export default function CTASection() {
           Join our network of trusted global partners and experience premium agricultural excellence.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <button
-            className="px-8 py-3 rounded-lg font-semibold transition-all hover:shadow-lg hover:scale-105"
-            style={{ backgroundColor: COLORS.secondary, color: COLORS.foreground }}
-          >
+          <LinkButton href="/quote" className="px-8 py-3" style={{ backgroundColor: COLORS.secondary, color: COLORS.foreground }} aria-label="Request a Quote">
             Request a Quote
-          </button>
-          <button
-            className="px-8 py-3 rounded-lg font-semibold border-2 transition-all hover:shadow-lg"
-            style={{ borderColor: COLORS.card }}
-          >
+          </LinkButton>
+          <LinkButton href="/contact" className="px-8 py-3" style={{ borderColor: COLORS.card, color: COLORS.card }} aria-label="Schedule a Call">
             Schedule a Call
-          </button>
+          </LinkButton>
         </div>
       </div>
     </section>

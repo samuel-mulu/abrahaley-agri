@@ -40,21 +40,25 @@ const socialLinks = [
     name: 'Facebook',
     href: 'https://www.facebook.com/AbrahaleyAgriculture',
     icon: FacebookIcon,
+    color: '#1877F2',
   },
   {
     name: 'YouTube',
     href: 'https://www.youtube.com/',
     icon: YoutubeIcon,
+    color: '#FF0000',
   },
   {
     name: 'WhatsApp',
-    href: 'https://wa.me/25112345678',
+    href: 'https://wa.me/251911233225',
     icon: WhatsAppIcon,
+    color: '#25D366',
   },
   {
     name: 'TikTok',
     href: 'https://www.tiktok.com/',
     icon: TikTokIcon,
+    color: '#000000',
   },
 ]
 
@@ -93,9 +97,9 @@ export default function Footer() {
           {/* Contact */}
           <div>
             <h4 className="font-semibold mb-3">Contact</h4>
-            <p className="text-sm opacity-75 mb-2">Addis Ababa, Ethiopia</p>
-            <p className="text-sm opacity-75">hello@abrahaley.com</p>
-            <p className="text-sm opacity-75">+251-1-234-5678</p>
+            <p className="text-sm opacity-90 mb-2">Addis Ababa, Ethiopia</p>
+            <p className="text-sm opacity-90">abrhaleyydeg@gmail.com</p>
+            <p className="text-sm opacity-90">+251911233225</p>
 
             <div className="mt-6">
               <h4 className="font-semibold mb-3">Follow us</h4>
@@ -109,7 +113,8 @@ export default function Footer() {
                       target="_blank"
                       rel="noreferrer"
                       aria-label={link.name}
-                      className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-white text-slate-900 shadow-sm transition hover:bg-slate-100"
+                      className="inline-flex h-12 w-12 items-center justify-center rounded-full shadow-sm transition hover:opacity-90"
+                      style={{ backgroundColor: link.color, color: '#FFFFFF' }}
                     >
                       <Icon className="h-6 w-6" />
                     </a>

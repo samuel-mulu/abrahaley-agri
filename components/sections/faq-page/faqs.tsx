@@ -136,7 +136,7 @@ export default function FAQsSection() {
                           className="px-6 pb-6 border-t"
                           style={{
                             borderColor: COLORS.border,
-                            color: COLORS.mutedForeground,
+                            color: COLORS.foreground,
                           }}
                         >
                           {item.answer}
